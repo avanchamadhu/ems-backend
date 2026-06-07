@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# IDE files
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+
+# Uploaded files
+uploads/
+
+# Environment / secrets
+*.env
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
